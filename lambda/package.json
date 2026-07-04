@@ -1,0 +1,21 @@
+{
+  "name": "quiz-app-lambda-functions",
+  "version": "1.0.0",
+  "description": "AWS Lambda functions for managing quiz questions in DynamoDB",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "aws",
+    "lambda",
+    "dynamodb",
+    "quiz",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "aws-sdk": "^2.1691.0"
+  }
+}
